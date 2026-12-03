@@ -17,3 +17,4 @@ Silver,TERM_2,Long Term rename 2026-10-19 (Celeste) - Silver joins Bronze/Gold/P
 Renewal - Silver,TERM_2,Contact-side Active Product value for Silver - same shape as the other Renewal - prefixed values
 Winback - Silver,TERM_2,Contact-side Active Product value for Silver - same shape as the other Winback - prefixed values
 Renewal Gold,TERM_2,A HubSpot workflow wrote Renewal Gold instead of Gold on deal 44863017850 ($6800) - caught 2026-09-03 as UNMAPPED cash silently dropping out of Tier of Origin; mapped defensively in case the workflow repeats
+Mastermind Platinum,MM_TIER,Found UNMAPPED 2026-12-03 via Nov 2026 tier reconciliation (4 deals $72000 - 62793428261 / 68014425469 / 60315273845 / 68017566614) - Celeste artifact tierOf() already treats any Mastermind value as MM
